@@ -1,0 +1,14 @@
+apiVersion: orbixal.ai/v1
+kind: dataset
+metadata:
+  name: Orbixal Synthetic Market Snapshot Dataset Direct QA 01
+  version: 1.0.0
+  description: Synthetic daily OHLCV and sentiment observations for testing Orbixal dataset publishing workflows.
+  tags:
+    - synthetic
+    - market_data
+    - qa
+    - tabular
+  slug: orbixal_market_dataset_direct_qa_20260715_01
+spec:
+  dataset: {}
